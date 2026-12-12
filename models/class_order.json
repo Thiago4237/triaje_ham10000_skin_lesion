@@ -1,0 +1,12 @@
+{
+  "descripcion": "Orden EXACTO de las 7 salidas del modelo (posicion = indice de salida). No reordenar sin reentrenar.",
+  "classes": [
+    {"code": "nv",    "name": "Nevo melanocítico",           "risk": "benigna"},
+    {"code": "mel",   "name": "Melanoma",                    "risk": "peligrosa"},
+    {"code": "bkl",   "name": "Lesión queratósica benigna",  "risk": "benigna"},
+    {"code": "bcc",   "name": "Carcinoma basocelular",       "risk": "peligrosa"},
+    {"code": "akiec", "name": "Queratosis actínica / Bowen", "risk": "peligrosa"},
+    {"code": "vasc",  "name": "Lesión vascular",             "risk": "benigna"},
+    {"code": "df",    "name": "Dermatofibroma",              "risk": "benigna"}
+  ]
+}
